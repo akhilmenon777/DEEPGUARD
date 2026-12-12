@@ -359,16 +359,8 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📧 Contact
 
-**Project Link**: [https://github.com/YOUR_USERNAME/deepguard](https://github.com/YOUR_USERNAME/deepguard)
+**Project Link**: [https://github.com/akhilmenon777/deepguard](https://github.com/akhilmenon777/DEEPGUARD)
 
-**Your Name** - your.email@example.com
+**AKHIL Menon** - akhil.menon.18.005@gmail.com
 
----
 
-<div align="center">
-
-**⭐ If you find this project helpful, please consider giving it a star!**
-
-Made with ❤️ and PyTorch
-
-</div>
